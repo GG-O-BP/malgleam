@@ -1,0 +1,15 @@
+name = "malgleam"
+version = "1.0.0"
+description = "기상청 Open API 3종(단기예보, 중기예보, 생활기상지수)의 타입 안전 Gleam 래퍼. 12개 엔드포인트, 자동 격자 변환, 패턴 매칭 가능한 응답 타입 제공."
+licences = ["BlueOak-1.0.0"]
+repository = { type = "github", user = "GG-O-BP", repo = "malgleam" }
+links = [{ title = "Repository", href = "https://github.com/GG-O-BP/malgleam" }]
+
+[dependencies]
+gleam_stdlib = ">= 0.44.0 and < 2.0.0"
+gleam_http = ">= 4.0.0 and < 5.0.0"
+gleam_json = ">= 3.0.0 and < 4.0.0"
+gleam_community_maths = ">= 2.0.0 and < 3.0.0"
+
+[dev_dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"
